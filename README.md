@@ -4,6 +4,7 @@ A personal-first collection of reusable agent skills, shared publicly. Original 
 
 ## Available skills
 
+- [git-commit](skills/git-commit/SKILL.md) — Stage related changes and create Conventional Commits. Forked from [github/awesome-copilot](skills/git-commit/UPSTREAM.md).
 - [reflect-and-prevent](skills/reflect-and-prevent/SKILL.md) — Review a user-supplied correction and propose a reusable prevention measure. Persistent changes require explicit approval after a preview. Includes Pi's `/skill:reflect-and-prevent` invocation syntax; other agents may use different invocation conventions.
 
 ## Install
